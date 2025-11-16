@@ -1,0 +1,120 @@
+[
+  {
+    "model": "incidents.incident",
+    "pk": 1,
+    "fields": {
+      "incident_id": "INC-20250115-001",
+      "title": "Ransomware Infection on Finance Department Workstations",
+      "description": "Multiple workstations in the finance department have been encrypted by ransomware. Users report seeing ransom notes demanding cryptocurrency payment. Initial analysis suggests WannaCry variant.",
+      "category": "ransomware",
+      "severity": "critical",
+      "status": "investigating",
+      "detected_at": "2025-01-15T08:30:00Z",
+      "reported_at": "2025-01-15T08:35:00Z",
+      "affected_systems": "FINANCE-WS-01 through FINANCE-WS-15, File Server FS-FIN-01",
+      "affected_users_count": 15,
+      "data_classification": "confidential",
+      "business_impact": "Finance department operations halted. Q4 financial reporting at risk.",
+      "source_ip": "192.168.10.45",
+      "attack_vectors": "Email attachment, SMB vulnerability exploitation",
+      "indicators_of_compromise": "Hash: a3c5e7f2d9b1... , C2 Domain: evil-c2[.]com",
+      "requires_notification": true,
+      "tags": ["ransomware", "wannacry", "finance", "critical-business-impact"]
+    }
+  },
+  {
+    "model": "incidents.incident",
+    "pk": 2,
+    "fields": {
+      "incident_id": "INC-20250114-002",
+      "title": "Credential Phishing Campaign Targeting Executives",
+      "description": "Multiple executives received sophisticated phishing emails impersonating the CEO, requesting immediate credential updates. Two executives clicked the link before the campaign was detected.",
+      "category": "phishing",
+      "severity": "high",
+      "status": "containment",
+      "detected_at": "2025-01-14T14:20:00Z",
+      "reported_at": "2025-01-14T14:25:00Z",
+      "affected_systems": "Email system, potentially VPN and SSO",
+      "affected_users_count": 2,
+      "data_classification": "restricted",
+      "business_impact": "Potential compromise of executive accounts and sensitive communications",
+      "source_ip": "185.220.101.42",
+      "source_country": "Unknown",
+      "attack_vectors": "Spear phishing email with fake Microsoft login page",
+      "indicators_of_compromise": "Phishing domain: microsoft-security-update[.]com, IP: 185.220.101.42",
+      "requires_notification": false,
+      "tags": ["phishing", "credential-theft", "executives", "social-engineering"]
+    }
+  },
+  {
+    "model": "incidents.incident",
+    "pk": 3,
+    "fields": {
+      "incident_id": "INC-20250113-003",
+      "title": "Unauthorized Access to Customer Database",
+      "description": "Suspicious database queries detected accessing customer PII. Investigation reveals compromised service account credentials. Approximately 50,000 customer records potentially accessed.",
+      "category": "data_breach",
+      "severity": "critical",
+      "status": "containment",
+      "detected_at": "2025-01-13T02:15:00Z",
+      "reported_at": "2025-01-13T06:00:00Z",
+      "affected_systems": "Production Customer Database (PROD-DB-01)",
+      "affected_users_count": 50000,
+      "data_classification": "restricted",
+      "business_impact": "Potential GDPR breach notification required. Customer data compromised including names, emails, addresses.",
+      "estimated_loss": "250000.00",
+      "source_ip": "45.33.18.44",
+      "source_country": "Netherlands",
+      "attack_vectors": "Compromised service account, SQL injection possible entry vector",
+      "indicators_of_compromise": "Unusual queries from IP 45.33.18.44, service account SVC-API-01 compromised",
+      "requires_notification": true,
+      "regulatory_requirements": ["GDPR Article 33", "GDPR Article 34"],
+      "tags": ["data-breach", "gdpr", "customer-data", "unauthorized-access"]
+    }
+  },
+  {
+    "model": "incidents.incident",
+    "pk": 4,
+    "fields": {
+      "incident_id": "INC-20250112-004",
+      "title": "Insider Threat - Unauthorized Data Exfiltration",
+      "description": "Employee from IT department detected downloading large volumes of sensitive data to external USB drive days before resignation. DLP alerts triggered.",
+      "category": "insider_threat",
+      "severity": "high",
+      "status": "investigating",
+      "detected_at": "2025-01-12T16:45:00Z",
+      "reported_at": "2025-01-12T17:00:00Z",
+      "affected_systems": "File servers, workstation IT-WS-087",
+      "affected_users_count": 1,
+      "data_classification": "confidential",
+      "business_impact": "Potential intellectual property theft, confidential project data compromised",
+      "attack_vectors": "Authorized access, USB storage device",
+      "indicators_of_compromise": "Unusual data transfer patterns, after-hours access",
+      "requires_notification": false,
+      "tags": ["insider-threat", "data-exfiltration", "dlp", "hr-incident"]
+    }
+  },
+  {
+    "model": "incidents.incident",
+    "pk": 5,
+    "fields": {
+      "incident_id": "INC-20250111-005",
+      "title": "Malware Infection via Compromised Website",
+      "description": "Multiple users infected with banking trojan after visiting a compromised partner website. Malware detected attempting to steal credentials and financial data.",
+      "category": "malware",
+      "severity": "medium",
+      "status": "recovery",
+      "detected_at": "2025-01-11T10:20:00Z",
+      "reported_at": "2025-01-11T10:30:00Z",
+      "affected_systems": "8 workstations across marketing and sales departments",
+      "affected_users_count": 8,
+      "data_classification": "internal",
+      "business_impact": "Temporary loss of productivity, potential credential compromise",
+      "source_ip": "104.21.45.89",
+      "attack_vectors": "Drive-by download from compromised website",
+      "indicators_of_compromise": "Malware hash: b7e3f1a8c9d2..., C2: malware-c2[.]net",
+      "requires_notification": false,
+      "tags": ["malware", "banking-trojan", "drive-by-download"]
+    }
+  }
+]

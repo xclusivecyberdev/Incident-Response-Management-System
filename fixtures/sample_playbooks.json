@@ -1,0 +1,74 @@
+[
+  {
+    "model": "playbooks.playbook",
+    "pk": 1,
+    "fields": {
+      "name": "Ransomware Response Playbook",
+      "description": "Standard operating procedure for responding to ransomware incidents",
+      "category": "ransomware",
+      "severity_applicability": ["critical", "high"],
+      "version": "1.0",
+      "is_active": true,
+      "is_automated": false,
+      "requires_approval": true,
+      "compliance_frameworks": ["NIST", "ISO27001"],
+      "execution_timeout": 7200,
+      "prerequisites": "Ensure incident commander is designated and all team members are available",
+      "expected_outcome": "Ransomware contained, systems isolated, and recovery plan initiated"
+    }
+  },
+  {
+    "model": "playbooks.playbook",
+    "pk": 2,
+    "fields": {
+      "name": "Phishing Email Response",
+      "description": "Quick response playbook for phishing email incidents",
+      "category": "phishing",
+      "severity_applicability": ["high", "medium", "low"],
+      "version": "1.0",
+      "is_active": true,
+      "is_automated": true,
+      "requires_approval": false,
+      "compliance_frameworks": ["GDPR"],
+      "execution_timeout": 1800,
+      "prerequisites": "Email headers and samples collected",
+      "expected_outcome": "Phishing emails blocked, affected users notified, and threat neutralized"
+    }
+  },
+  {
+    "model": "playbooks.playbook",
+    "pk": 3,
+    "fields": {
+      "name": "Data Breach Response",
+      "description": "Comprehensive playbook for data breach incidents including GDPR compliance",
+      "category": "data_breach",
+      "severity_applicability": ["critical", "high"],
+      "version": "1.0",
+      "is_active": true,
+      "is_automated": false,
+      "requires_approval": true,
+      "compliance_frameworks": ["GDPR", "CCPA", "HIPAA"],
+      "execution_timeout": 10800,
+      "prerequisites": "Legal team notified, breach scope estimated",
+      "expected_outcome": "Breach contained, authorities notified, affected individuals contacted"
+    }
+  },
+  {
+    "model": "playbooks.playbook",
+    "pk": 4,
+    "fields": {
+      "name": "DDoS Mitigation",
+      "description": "Playbook for mitigating distributed denial of service attacks",
+      "category": "ddos",
+      "severity_applicability": ["critical", "high", "medium"],
+      "version": "1.0",
+      "is_active": true,
+      "is_automated": true,
+      "requires_approval": false,
+      "compliance_frameworks": [],
+      "execution_timeout": 3600,
+      "prerequisites": "Network monitoring tools active, DDoS protection service available",
+      "expected_outcome": "Traffic filtered, services restored, attack source identified"
+    }
+  }
+]
